@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="portFolio..scss">
+</head>
+<body>
+
+    <!-- portfolio.component.html -->
+<div class="portfolio-container">
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand brand-name" href="#">Priya Tiwari</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" (click)="scrollToSection('home')">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" (click)="scrollToSection('about')">About Me</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" (click)="scrollToSection('services')">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" (click)="scrollToSection('portfolio')">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" (click)="scrollToSection('contact')">Contact Me</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section d-flex align-items-center">
+    <!-- Animated Background -->
+    <div class="animated-bg">
+      <div class="floating-particle"></div>
+      <div class="floating-particle"></div>
+      <div class="floating-particle"></div>
+      <div class="floating-particle"></div>
+      <div class="floating-particle"></div>
+      <div class="circuit-pattern"></div>
+      <div class="neural-network"></div>
+    </div>
+
+    <div class="container-fluid h-100">
+      <div class="row h-100 align-items-center">
+        <!-- Left Content -->
+        <div class="col-lg-6 hero-content">
+          <div class="text-content">
+            <h1 class="hero-greeting">Hey, I am <span class="typewriter text-danger">Priya Tiwari</span></h1>
+            <h2 class="hero-title">I am an Software Developer (Angular Developer)</h2>
+
+            <!-- Social Links -->
+            <div class="social-links mt-4">
+              <button class="btn social-btn" (click)="openSocialLink('linkedin')">
+                <i class="fab fa-linkedin-in"></i>
+              </button>
+              <button class="btn social-btn" (click)="openSocialLink('github')">
+                <i class="fab fa-github"></i>
+              </button>
+              <button class="btn social-btn" (click)="openSocialLink('twitter')">
+                <i class="fab fa-twitter"></i>
+              </button>
+              <button class="btn social-btn" (click)="openSocialLink('youtube')">
+                <i class="fab fa-youtube"></i>
+              </button>
+              <button class="btn social-btn" (click)="openSocialLink('instagram')">
+                <i class="fab fa-instagram"></i>
+              </button>
+            </div>
+
+            <div class="action-buttons mt-5">
+              <!-- <button class="btn btn-primary me-3 cta-btn">Download CV</button> -->
+              <button class="btn btn-outline-light cta-btn" (click)="scrollToSection('contact')">Contact Me</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Content - AI Visual -->
+        <div class="col-lg-6 d-flex justify-content-center align-items-center">
+          <div class="ai-visual">
+            <div class="robot-head">
+              <div class="face-glow"></div>
+              <div class="neural-connections"></div>
+              <div class="data-stream"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll to Top Button - Fixed Position -->
+    <div class="scroll-to-top" id="scrollToTopBtn">
+      <button class="btn">
+        <i class="fas fa-chevron-up"></i>
+        Scroll to Top
+      </button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center">About Me</h2>
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div class="about-content text-center">
+            <div class="profile-image-container mb-4">
+              <img src="../../assets/priya.jpg" alt="Priya Tiwari -Software Developer" class="profile-image">
+              <div class="image-border"></div>
+              <div class="image-glow"></div>
+            </div>
+            <p class="lead">
+              I’m Priya Tiwari, a Front-End Developer with over 3 years of experience in building responsive, scalable,
+              and user-friendly web applications. I specialize in Angular, TypeScript, and JavaScript, and have worked
+              on real-time projects using frameworks like Nuxt.js and tools like Tailwind CSS.
+              I’m passionate about clean code, modern UI/UX design, and solving real-world problems through technology.
+              I enjoy turning complex challenges into elegant front-end solutions, and I'm always eager to learn and
+              grow.
+            </p>
+            <div class="skills-highlight my-5">
+              <span class="skill-tag">Angular Developer</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Nuxt.js</span>
+              <span class="skill-tag">Html & Css</span>
+              <span class="skill-tag">Tailwind</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section-padding bg-dark-alt ">
+    <div class="container">
+      <h2 class="section-title text-center">Services</h2>
+      <div class="row g-4 pb-5">
+        <div class="col-md-4">
+          <div class="portfolio-item">
+            <h5>Front-End Development</h5>
+            <p>Building responsive, accessible, and high-performance user interfaces using Angular 16+, HTML, CSS,
+              TypeScript, and RxJS.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="portfolio-item">
+            <h5>UI/UX Implementation</h5>
+            <p>Translating Figma and Adobe XD designs into pixel-perfect, modern UIs using Tailwind CSS with a focus on
+              usability and performance.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="portfolio-item">
+            <h5>Reusable Component Architecture</h5>
+            <p>Designing scalable, reusable, and maintainable UI components that ensure consistency and reduce technical
+              debt in large applications.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="section-padding pb-5">
+    <div class="container">
+      <h2 class="section-title text-center">My Work</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="portfolio-item">
+            <h5>Service Marketplace (10/2023 - 05/2025)</h5>
+            <p>Designed and implemented fully responsive user interfaces that function seamlessly across a wide range of
+              devices, including desktops, laptops, Mac systems, tablets, and smartphones. Successfully integrated APIs
+              to enable dynamic application behavior and data exchange. Delivered scalable, maintainable web solutions
+              using Angular 18 and Tailwind CSS, ensuring compliance with project requirements and modern UI
+              standards.<br><strong>Tech Stack:</strong> TypeScript, Tailwind CSS, Angular 16</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="portfolio-item">
+            <h5>Health-Link (May 2024 – Present)</h5>
+            <p>Built responsive and dynamic user interfaces with seamless API integration. Developed reusable components
+              and custom directives to implement complex UI functionality. Contributed to three sub-projects under the
+              Health-Link umbrella:<br>
+            <ul>
+              <li><strong>Pharma Website:</strong> Created fully responsive static screens using Nuxt.js and Tailwind
+                CSS.</li>
+              <li><strong>Food Website:</strong> Developed an e-commerce platform using Angular, TypeScript, and
+                Tailwind CSS.</li>
+            </ul>
+            <strong>Tech Stack:</strong>
+            <p> Nuxt.js, TypeScript, NocoDB, Tailwind CSS</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="portfolio-item">
+            <h5>QH - Malware Visual Design (03/2024 - 10/2024)</h5>
+            <p>Pixel-perfect Figma-to-Angular UI implementation, data visualizations via AMCharts 5, and real-time API
+              integration.<br><strong>Tech Stack:</strong> Angular 18, Bootstrap, TypeScript, HTML5</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="portfolio-item">
+            <h5>Lyca Mobile and Lyca Belgium (July 2023 – December 2023)</h5>
+            <p>Developed and enhanced responsive UIs with dynamic functionalities. Implemented routing and observables
+              for e-signatures and document handling. Utilized Angular Material and SCSS for efficient and structured
+              development.<br><strong>Tech Stack:</strong> Angular, Bootstrap, Angular Material, TypeScript, SCSS</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="portfolio-item">
+            <h5>Dynamide (February 2023 – March 2023)</h5>
+            <p>Delivered responsive and interactive user interfaces using Angular and modern CSS practices for an
+              engaging user experience.<br><strong>Tech Stack:</strong> TypeScript, Tailwind CSS, Angular</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="portfolio-item">
+            <h5>Thrymr OS2 (August 2022 – March 2024)</h5>
+            <p>Developed a responsive and user-friendly product UI featuring interactive charts using Apex Charts.
+              Integrated REST APIs and implemented TypeScript logic to handle business data and workflows. Managed
+              employee data modules with features like check-in/check-out and DSR tracking.<br><strong>Tech
+                Stack:</strong> TypeScript, Bootstrap, NG-Prime, Angular</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-padding bg-dark text-light">
+    <div class="container pb-5">
+      <h2 class="section-title text-center">Contact Me</h2>
+
+      <!-- <h2 class="section-title text-center text-info mb-5">Contact Me</h2> -->
+      <div class="row">
+        <!-- Left Side Contact Info -->
+        <div class="col-lg-6 mb-4">
+          <div class="contact-info">
+            <p><i class="fas fa-user text-info me-2"></i> Priya (Angular developer)</p>
+            <p><i class="fas fa-phone text-info me-2"></i> +91 6388758773</p>
+            <p><i class="fas fa-envelope text-info me-2"></i> tiwaripriya2510@gmail.com</p>
+            <p><i class="fas fa-map-marker-alt text-info me-2"></i> Lucknow, UP, India</p>
+            <div class="mt-3">
+              <a href="#" class="text-info fs-4 me-3"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="text-info fs-4 me-3"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="text-info fs-4"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side Contact Form -->
+        <div class="col-lg-6">
+          <form class="contact-form">
+            <div class="mb-3">
+              <input type="text" class="form-control bg-dark text-white border-secondary" placeholder="Your Name"
+                required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control bg-dark text-white border-secondary" placeholder="Your Email"
+                required>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control bg-dark text-white border-secondary" rows="5" placeholder="Your Message"
+                required></textarea>
+            </div>
+            <button type="submit" class="btn btn-info w-100 text-white">
+              <i class="fas fa-paper-plane me-2"></i>Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark-alt text-center text-light py-3">
+    <p class="mb-0">© 2025 Portfolio Priya Tiwari. All Rights Reserved.</p>
+  </footer>
+
+</div>
+
+ <script src="portFolio.js"></script>
+
+    
+</body>
+</html>

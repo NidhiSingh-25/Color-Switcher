@@ -1,0 +1,18 @@
+body{
+    background-color: black;
+}
+#clock{
+    color:deeppink;
+    font-size: 9rem;
+    padding: 50px;
+
+}
+h1{
+    color: darkred;
+    text-align: center;
+    margin-top: 150px;
+    font-size: 5rem;
+}
+div{
+    text-align: center;
+}
